@@ -1,0 +1,443 @@
+canonical_identifier: bkk:krp/KR6k0155/v1
+canonical_location: https://kanripo.org/bkk/KR6k0155/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 四分比丘尼鈔
+  identifiers:
+    alt_id:
+    - X40n0724
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X40/X40n0724.xml
+    old_id: X40n0724
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0155_000.yaml, hash: 'sha256:aafe8b26dff044865f9164ed758026e796d70009006d8b91559cb0b8ecfb09f3'}
+  - {seq: 2, filename: KR6k0155_002.yaml, hash: 'sha256:9e764d685eb158b6ed91a76e5d2b70c60bb3d597d2dfd2b6cadca14723b744b5'}
+  - {seq: 3, filename: KR6k0155_003.yaml, hash: 'sha256:e18215c4af17228a09a6e588e86b9e67cfd7dfd4f66c48354eb879896c8010aa'}
+  - {seq: 4, filename: KR6k0155_004.yaml, hash: 'sha256:feda211c6dcb6898536d4a3d4b8953365cc4f0796e1dda47337e17d3e04ff11e'}
+  - {seq: 5, filename: KR6k0155_005.yaml, hash: 'sha256:81df5082849cad94ee64e2327779a6534ccede492a67ac2c5da4956842c6e349'}
+  - {seq: 6, filename: KR6k0155_006.yaml, hash: 'sha256:77122d55c704041880486e95c78f45fcca7ecdc0a27a7583d8f1408b4992620e'}
+  - {seq: 7, filename: KR6k0155_007.yaml, hash: 'sha256:69e66f5ebcdad2c42a46b3d9ced6970e35a7c1b39fd601e406d29364761b9c46'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0155_000.markers.yaml, hash: 'sha256:d3d779eb37a403f8775791987e1362a9926dc58c46b16754f2a440acf4a445a6'}
+  - {seq: 2, role: markers, filename: assets/KR6k0155_002.markers.yaml, hash: 'sha256:2d8eafd03b3bab0dfeb4fe47039a3817546ddb03206ce90f3c682571c892ca13'}
+  - {seq: 3, role: markers, filename: assets/KR6k0155_003.markers.yaml, hash: 'sha256:c9d03a2baeaca6411cbe5b500b38b02751797ed7b7e2af00581249402506c849'}
+  - {seq: 4, role: markers, filename: assets/KR6k0155_004.markers.yaml, hash: 'sha256:1987e8f780839a8015f711a6481bacfd055b1ddbd818cce4ea4534da93ad4da3'}
+  - {seq: 5, role: markers, filename: assets/KR6k0155_005.markers.yaml, hash: 'sha256:58516dc28b48ff1ecab5102e2890b66da0a9a09c39769e8b3093f1addeac9b40'}
+  - {seq: 6, role: markers, filename: assets/KR6k0155_006.markers.yaml, hash: 'sha256:7c0f73207d7e46561a1110620cfdd69e0ba6e1fe237643db79c14e2b3c0a41d6'}
+  - {seq: 7, role: markers, filename: assets/KR6k0155_007.markers.yaml, hash: 'sha256:1e126d83eec84aee91763330abd06fe3da7d076276dd0e7a77a9ff8dd817fe7c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0155_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 724-A 四分律比丘尼鈔卷上(并序)
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0155_X_000-mulu-2
+    span:
+    - front
+    - 462
+    - 462
+  label: 篇目
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 12678
+  label: 四分律比丘尼鈔卷上之上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 勸學篇第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-2
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 釋聚篇第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-3
+    span:
+    - body
+    - 2500
+    - 2500
+  label: 結界篇第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-4
+    span:
+    - body
+    - 5542
+    - 5542
+  label: 集眾篇第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-5
+    span:
+    - body
+    - 6367
+    - 6367
+  label: 足數篇第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-6
+    span:
+    - body
+    - 7378
+    - 7378
+  label: 受欲篇第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-7
+    span:
+    - body
+    - 8068
+    - 8068
+  label: 十戒篇第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-8
+    span:
+    - body
+    - 10572
+    - 10572
+  label: 學戒篇第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0155_X_1a-mulu-9
+    span:
+    - body
+    - 12287
+    - 12287
+  label: 畜眾篇第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 16518
+  label: 四分律比丘尼鈔卷上之下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 具戒篇第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-2
+    span:
+    - body
+    - 7080
+    - 7080
+  label: 六念篇第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-3
+    span:
+    - body
+    - 7584
+    - 7584
+  label: 受衣篇第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-4
+    span:
+    - body
+    - 10799
+    - 10799
+  label: 受󰊇篇第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-5
+    span:
+    - body
+    - 11662
+    - 11662
+  label: 淨施篇第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0155_X_1b-mulu-6
+    span:
+    - body
+    - 12750
+    - 12750
+  label: 說戒篇第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 16146
+  label: 四分律比丘尼鈔卷中之上
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 安居篇第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-2
+    span:
+    - body
+    - 1516
+    - 1516
+  label: 受日篇第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-3
+    span:
+    - body
+    - 2543
+    - 2543
+  label: 自恣篇第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-4
+    span:
+    - body
+    - 4941
+    - 4941
+  label: 師徒篇第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-5
+    span:
+    - body
+    - 8124
+    - 8124
+  label: 致敬篇第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0155_X_2a-mulu-6
+    span:
+    - body
+    - 12479
+    - 12479
+  label: 隨戒篇第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0155_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 15379
+  label: 四分律比丘尼鈔卷中之下
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 16717
+  label: 四分律比丘尼鈔卷下之上
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 匡眾篇第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-2
+    span:
+    - body
+    - 3336
+    - 3336
+  label: 翻淨篇第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-3
+    span:
+    - body
+    - 6052
+    - 6052
+  label: 受藥篇第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-4
+    span:
+    - body
+    - 7464
+    - 7464
+  label: 訃請篇第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-5
+    span:
+    - body
+    - 11498
+    - 11498
+  label: 屆寺篇第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0155_X_3a-mulu-6
+    span:
+    - body
+    - 12598
+    - 12598
+  label: 懺悔篇第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 16586
+  label: 四分律比丘尼鈔卷下之下
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-mulu-1
+    span:
+    - body
+    - 6395
+    - 6395
+  label: 送終篇第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-mulu-2
+    span:
+    - body
+    - 7958
+    - 7958
+  label: 二衣篇第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-mulu-3
+    span:
+    - body
+    - 13444
+    - 13444
+  label: 雜要篇第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-mulu-4
+    span:
+    - body
+    - 16101
+    - 16101
+  label: 後記
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0155_X_3b-mulu-5
+    span:
+    - body
+    - 16329
+    - 16329
+  label: No. 724-B 䟦比丘尼鈔後
+  type: mulu
+  level: 1
+hash: sha256:60977e10830b0adcb35e8a29644d9a83727084abc244b20962f44d9d9f7e7dad
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0155/v1
 canonical_location: https://kanripo.org/bkk/KR6k0155/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 四分比丘尼鈔
   identifiers:
@@ -21,21 +21,21 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0155_000.yaml, hash: 'sha256:b5f0ca766c9cb1e5519edb1b6af0e2efe98c03d530c91a9c2c1cd6c0c5d73828'}
-  - {seq: 2, filename: KR6k0155_002.yaml, hash: 'sha256:5828a9ca9508fed05e0b9be48ca674f4d18c92b60d8218650d32993f2b916391'}
-  - {seq: 3, filename: KR6k0155_003.yaml, hash: 'sha256:7ca7f0e935d89e0e16ac271e0b5915854d8570aef127c80d4351fd467ffec735'}
-  - {seq: 4, filename: KR6k0155_004.yaml, hash: 'sha256:63a08431c2e1780a0ba7fde345ccab1f17e792343bae2208c704990370af740e'}
-  - {seq: 5, filename: KR6k0155_005.yaml, hash: 'sha256:eaad79828dbde2f20ae572747c50eb6cfccf5662f1ba4b8b53601fc177c26b25'}
-  - {seq: 6, filename: KR6k0155_006.yaml, hash: 'sha256:e249df87153885fb2bc69b67038ffaf031f17d6a59e928bdaa08d08c4cd0b461'}
-  - {seq: 7, filename: KR6k0155_007.yaml, hash: 'sha256:4f70147bf4522ae9408976696242d1bf6da20ed8f45adbc33ccbfe71ea0279d7'}
+  - {seq: 0, filename: KR6k0155_000.yaml, hash: 'sha256:d178a10f8f973e99f5901dd026f49aa583964697d37ee44eed5e34ba5e214d0f'}
+  - {seq: 2, filename: KR6k0155_002.yaml, hash: 'sha256:8229b7d39106914ae85d4e672beefb96ef40568ca4c8cdb119958054c30317ca'}
+  - {seq: 3, filename: KR6k0155_003.yaml, hash: 'sha256:3871e7c846c27251ec091bcc5f6218c92f1a4ae00166db2e3546715c9ecc33e1'}
+  - {seq: 4, filename: KR6k0155_004.yaml, hash: 'sha256:b9b0a9482bcb672fa9b74e29f2ff89d70bec720f3fe6ddd21ff2ef5110d3699b'}
+  - {seq: 5, filename: KR6k0155_005.yaml, hash: 'sha256:15fb4e873fdac6385562a79cd6cdba730fd7684104b605da3a613064ef061549'}
+  - {seq: 6, filename: KR6k0155_006.yaml, hash: 'sha256:0cf2b0a079f23458aa953779886ae7e7d38be27fc71f309253d644ccd9f2c98a'}
+  - {seq: 7, filename: KR6k0155_007.yaml, hash: 'sha256:f0f81a354fa3815a0fd15b404076c82239f21b26f6545e0ce233a30167deb706'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0155_000.markers.yaml, hash: 'sha256:811ebcc2053841ccea51fa13ecdc7c786ca1c68c02f85414409cceecb053492b'}
-  - {seq: 2, role: markers, filename: assets/KR6k0155_002.markers.yaml, hash: 'sha256:572c191775594303e1876818ac44f2d3100a669e33f8410f370be43099eb0f2e'}
-  - {seq: 3, role: markers, filename: assets/KR6k0155_003.markers.yaml, hash: 'sha256:4f9828825400a5a3ac1e12f93482c16d4a290b287512f1163ff25f7acccb575f'}
-  - {seq: 4, role: markers, filename: assets/KR6k0155_004.markers.yaml, hash: 'sha256:5c765e1bb431f5f40ac495d9c5ebda864fba993cbf7dced2729c88be93fc800c'}
-  - {seq: 5, role: markers, filename: assets/KR6k0155_005.markers.yaml, hash: 'sha256:3163b6256a6d725ac0afc58b58348311169f24d2ad7d836dfcd19f0c187b4746'}
-  - {seq: 6, role: markers, filename: assets/KR6k0155_006.markers.yaml, hash: 'sha256:376a7db0f25c8468416388b8596278dcc09af5263f113aec99c226437a4244c3'}
-  - {seq: 7, role: markers, filename: assets/KR6k0155_007.markers.yaml, hash: 'sha256:2e1e5361a51660f24ff3e645a271c549e9113bc8289cb099b9320701a262eb61'}
+  - {seq: 0, role: markers, filename: assets/KR6k0155_000.markers.yaml, hash: 'sha256:39c489f7feaf0ac183204b6bf7d3c0ac90befb3a31f58bc85dbc31a865032c7b'}
+  - {seq: 2, role: markers, filename: assets/KR6k0155_002.markers.yaml, hash: 'sha256:e61a4d03e86a1f2d3d2334a005372a4e98ae6ae5304eaa774125f2130bc81b4d'}
+  - {seq: 3, role: markers, filename: assets/KR6k0155_003.markers.yaml, hash: 'sha256:a0fcd65562a6262333973e7d495fb6f54a42f06aa699ac8b8aa2a5dfc520e116'}
+  - {seq: 4, role: markers, filename: assets/KR6k0155_004.markers.yaml, hash: 'sha256:ca364d9a7937416ece762f49efe6ea6969c1bf037ba6a491b86bde933fb58485'}
+  - {seq: 5, role: markers, filename: assets/KR6k0155_005.markers.yaml, hash: 'sha256:ac48b98bd4e860834f6a3a98bece38ff540f1a558a032fae74e6197702da1e5a'}
+  - {seq: 6, role: markers, filename: assets/KR6k0155_006.markers.yaml, hash: 'sha256:3e7d290b26fe1800b9daacaaa20900f00047a0289f10ef29533cb1c3a9346960'}
+  - {seq: 7, role: markers, filename: assets/KR6k0155_007.markers.yaml, hash: 'sha256:4975f4806db94dcc37aaa631b23b39b92af28df4a2e793ee75279c364c62cc5d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -437,4 +437,7 @@ table_of_contents:
   label: No. 724-B 䟦比丘尼鈔後
   type: mulu
   level: 1
-hash: sha256:b925bdc14d4f728ade17776eb363d6110ca9a9144b875bf05c9f50b5533734e5
+hash: sha256:7c3c34a753c3094518c8ca6ed287eae59eeb07c40b0585a4d484ed8c04925207
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -8,15 +8,15 @@ body:
   hash: sha256:269a369372c1545e82d8a38b06ea445b08ac569769a6c15d038209b4312d6ee2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律比丘尼鈔卷上之上, id: KR6k0155_X_1a-juan-start, juan_n: 1a, jhead: 四分律比丘尼鈔卷上之上}
-  - {type: 其他, offset: 9, content: 勸學篇第一, id: KR6k0155_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1266, content: 釋聚篇第二, id: KR6k0155_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 2500, content: 結界篇第三, id: KR6k0155_X_1a-mulu-3, level: '1'}
-  - {type: 其他, offset: 5542, content: 集眾篇第四, id: KR6k0155_X_1a-mulu-4, level: '1'}
-  - {type: 其他, offset: 6367, content: 足數篇第五, id: KR6k0155_X_1a-mulu-5, level: '1'}
-  - {type: 其他, offset: 7378, content: 受欲篇第六, id: KR6k0155_X_1a-mulu-6, level: '1'}
-  - {type: 其他, offset: 8068, content: 十戒篇第七, id: KR6k0155_X_1a-mulu-7, level: '1'}
-  - {type: 其他, offset: 10572, content: 學戒篇第八, id: KR6k0155_X_1a-mulu-8, level: '1'}
-  - {type: 其他, offset: 12287, content: 畜眾篇第九, id: KR6k0155_X_1a-mulu-9, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 勸學篇第一, id: KR6k0155_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1266, content: 釋聚篇第二, id: KR6k0155_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2500, content: 結界篇第三, id: KR6k0155_X_1a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5542, content: 集眾篇第四, id: KR6k0155_X_1a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6367, content: 足數篇第五, id: KR6k0155_X_1a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7378, content: 受欲篇第六, id: KR6k0155_X_1a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8068, content: 十戒篇第七, id: KR6k0155_X_1a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10572, content: 學戒篇第八, id: KR6k0155_X_1a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12287, content: 畜眾篇第九, id: KR6k0155_X_1a-mulu-9, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12678, content: 四分律比丘尼鈔卷上之上, id: KR6k0155_X_1a-juan-end, juan_n: 1a, jhead: 四分律比丘尼鈔卷上之上}
 metadata:
   title: 四分比丘尼鈔
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X40/X40n0724.xml
     old_id: X40n0724
-hash: sha256:5828a9ca9508fed05e0b9be48ca674f4d18c92b60d8218650d32993f2b916391
+hash: sha256:c599ec61c3e1a4d7b873e803e1528a67b8230c1e7f537ba7e7c8289bf07c20b2

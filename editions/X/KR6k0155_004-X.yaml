@@ -8,12 +8,12 @@ body:
   hash: sha256:52dea02e11c9c7b1da16b4c6e220f9d7bc4ea83fa3efd332f0e833b12253cbd8
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律比丘尼鈔卷中之上, id: KR6k0155_X_2a-juan-start, juan_n: 2a, jhead: 四分律比丘尼鈔卷中之上}
-  - {type: 其他, offset: 9, content: 安居篇第十六, id: KR6k0155_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1516, content: 受日篇第十七, id: KR6k0155_X_2a-mulu-2, level: '1'}
-  - {type: 其他, offset: 2543, content: 自恣篇第十八, id: KR6k0155_X_2a-mulu-3, level: '1'}
-  - {type: 其他, offset: 4941, content: 師徒篇第十九, id: KR6k0155_X_2a-mulu-4, level: '1'}
-  - {type: 其他, offset: 8124, content: 致敬篇第二十, id: KR6k0155_X_2a-mulu-5, level: '1'}
-  - {type: 其他, offset: 12479, content: 隨戒篇第二十一, id: KR6k0155_X_2a-mulu-6, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 安居篇第十六, id: KR6k0155_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1516, content: 受日篇第十七, id: KR6k0155_X_2a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2543, content: 自恣篇第十八, id: KR6k0155_X_2a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4941, content: 師徒篇第十九, id: KR6k0155_X_2a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8124, content: 致敬篇第二十, id: KR6k0155_X_2a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12479, content: 隨戒篇第二十一, id: KR6k0155_X_2a-mulu-6, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16146, content: 四分律比丘尼鈔卷中之上, id: KR6k0155_X_2a-juan-end, juan_n: 2a, jhead: 四分律比丘尼鈔卷中之上}
 metadata:
   title: 四分比丘尼鈔
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X40/X40n0724.xml
     old_id: X40n0724
-hash: sha256:63a08431c2e1780a0ba7fde345ccab1f17e792343bae2208c704990370af740e
+hash: sha256:3940339f6143d02652a6f5bbf142932b138bdc03452717f5efa49a5788220761

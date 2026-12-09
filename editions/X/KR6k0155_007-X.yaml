@@ -8,12 +8,12 @@ body:
   hash: sha256:4384fb40a9b3b55179c7d57eea2ee77cf433a726b7687cf773b9b818389d203a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律比丘尼鈔卷下之下, id: KR6k0155_X_3b-juan-start, juan_n: 3b, jhead: 四分律比丘尼鈔卷下之下}
-  - {type: 其他, offset: 6395, content: 送終篇第二十八, id: KR6k0155_X_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 7958, content: 二衣篇第二十九, id: KR6k0155_X_3b-mulu-2, level: '1'}
-  - {type: 其他, offset: 13444, content: 雜要篇第三十, id: KR6k0155_X_3b-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6395, content: 送終篇第二十八, id: KR6k0155_X_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7958, content: 二衣篇第二十九, id: KR6k0155_X_3b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13444, content: 雜要篇第三十, id: KR6k0155_X_3b-mulu-3, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16101, content: 四分律比丘尼鈔卷下之下終, id: KR6k0155_X_3b-juan-end, juan_n: 3b, jhead: 四分律比丘尼鈔卷下之下終}
-  - {type: 附文, offset: 16101, content: 後記, id: KR6k0155_X_3b-mulu-4, level: '1'}
-  - {type: 序, offset: 16329, content: No. 724-B 䟦比丘尼鈔後, id: KR6k0155_X_3b-mulu-5, level: '1'}
+  - {type: 'cbeta:mulu', offset: 16101, content: 後記, id: KR6k0155_X_3b-mulu-4, level: '1', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 16329, content: No. 724-B 䟦比丘尼鈔後, id: KR6k0155_X_3b-mulu-5, level: '1', mulu_type: 序}
 metadata:
   title: 四分比丘尼鈔
   edition:
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X40/X40n0724.xml
     old_id: X40n0724
-hash: sha256:4f70147bf4522ae9408976696242d1bf6da20ed8f45adbc33ccbfe71ea0279d7
+hash: sha256:d3cbf95561bd5562e6ffe707680f74f784997eebbe228bd52b9c92945a0f6e4c
